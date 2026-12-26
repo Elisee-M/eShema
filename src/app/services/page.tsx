@@ -109,7 +109,7 @@ export default function ServicesPage() {
                 </div>
 
                 <div className={`lg:col-span-3 ${reverse ? "lg:order-1" : ""}`}>
-                  <div className="aspect-[4/5] overflow-hidden border border-line-dark">
+                  <div className="aspect-[10/7] overflow-hidden border border-line-dark">
                     <ServiceDiagram variant={service.diagram} className="h-full w-full" />
                   </div>
                 </div>
