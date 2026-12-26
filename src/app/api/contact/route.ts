@@ -9,7 +9,6 @@ const WINDOW_MS = 60_000;
 const MAX_ATTEMPTS = 3;
 
 function isRateLimited(key: string): boolean {
-  const now = Date.now();
   const recent = (attempts.get(key) ?? 0) + 1;
   attempts.set(key, recent);
   if (attempts.size > 500) {
