@@ -1,5 +1,11 @@
+import type { Metadata } from "next";
 import { ActionLink } from "@/components/ui/action-link";
 import { SectionLabel } from "@/components/ui/section-label";
+
+export const metadata: Metadata = {
+  title: "Page not found",
+  robots: { index: false, follow: false },
+};
 
 export default function NotFound() {
   return (
