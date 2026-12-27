@@ -61,10 +61,9 @@ export async function POST(request: Request) {
 
   const data = parsed.data;
   if (data.website) {
-    return NextResponse.json(
-      { ok: false, error: "Submission could not be accepted." },
-      { status: 400 },
-    );
+    // Honeypot filled: silently pretend the submission succeeded so bots
+    // cannot detect the trap and retry with new payloads.
+    return NextResponse.json({ ok: true });
   }
 
   const apiKey = process.env.RESEND_API_KEY;
